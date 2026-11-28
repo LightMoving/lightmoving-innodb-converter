@@ -2,7 +2,7 @@
 
 # 🛠 LightMoving InnoDB Converter
 
-![Version](https://img.shields.io/badge/version-1.0.15-blue)
+![Version](https://img.shields.io/badge/version-1.0.17-blue)
 ![WordPress](https://img.shields.io/badge/WordPress-7.1%2b-blue)
 ![License](https://img.shields.io/badge/license-GPL%20v2-green)
 
@@ -65,6 +65,9 @@ ALTER TABLE wp_posts ENGINE=InnoDB;
 ---
 
 ## 📜 Changelog
+### 1.0.17
+
+* Changes and Update 7.2
 ### 1.0.15
 
 - Release v1.0.15

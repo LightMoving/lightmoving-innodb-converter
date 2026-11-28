@@ -2,9 +2,9 @@
 Contributors: angelsrock
 Tags: database, innodb, myisam, tables, performance
 Requires at least: 5.8
-Tested up to: 7.1.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.15
+Stable tag: 1.0.17
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -73,6 +73,11 @@ Yes. Tables needing conversion are selected by default, but you can deselect any
 Yes. Always create a complete database backup before running database conversion operations.
 
 == Changelog ==
+= 1.0.17 =
+* Changes and Update 7.2
+
+= 1.0.16 =
+* Performance Upgrades and Compatibility
 
 = 1.0.14 =
 * Improvements and Compatibility
